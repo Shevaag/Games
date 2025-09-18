@@ -1,0 +1,2 @@
+
+"Catch The Goblin" is a game created using html, css, and javascript where players aim to score points by clicking on goblins that randomly appear on a 3x3 grid. Each successful click on a goblin earns 10 points, while clicking on bombs ends the game. With a 60-second countdown timer ticking down, the challenge lies in swiftly reacting to the appearance of goblins while avoiding bombs to maximize points. The game features a straightforward design with themed visuals and intuitive gameplay mechanics, offering a quick and enjoyable gaming experience.
